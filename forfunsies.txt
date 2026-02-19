@@ -1,0 +1,4 @@
+- drink: matcha latte
+- food spot: Italian Homemade
+- hobby: daytime naps
+
